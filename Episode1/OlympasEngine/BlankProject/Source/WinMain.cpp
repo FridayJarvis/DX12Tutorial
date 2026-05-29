@@ -29,6 +29,8 @@ VOID MessageLoop();
 #pragma endregion
 /*----------------------------------------*/
 
+WCHAR WindowClass[MAX_NAME_STRING] = L"TutorialOneClass";
+WCHAR WindowTitle[MAX_NAME_STRING] = L"Our First Window";
 
 /*----------------------------------------*/
 /*Opearaions						  */
@@ -114,6 +116,7 @@ VOID MessageLoop() {
 			DispatchMessage(&msg);
 		}
 	}
+	return 0;
 }
 #pragma endregion
 /*----------------------------------------*/
